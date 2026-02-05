@@ -1,0 +1,1 @@
+Add your images (e.g., hero.jpg) into this folder or update the CSS to point to remote images.

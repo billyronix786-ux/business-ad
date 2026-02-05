@@ -1,0 +1,15 @@
+*{box-sizing:border-box;margin:0;padding:0;font-family:Inter,system-ui,Arial, sans-serif}
+body{color:#1f2937;line-height:1.5}
+.container{max-width:1100px;margin:0 auto;padding:2rem}
+.hero{background-image:url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1600&q=60');background-size:cover;background-position:center;color:#fff;padding:6rem 0;text-align:center}
+.hero h1{font-size:2.25rem;margin-bottom:.5rem}
+.hero p{opacity:.95;margin-bottom:1rem}
+.btn{display:inline-block;background:#10b981;color:#fff;padding:.75rem 1.25rem;border-radius:.5rem;text-decoration:none}
+.content{padding:4rem 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.5rem}
+.grid article{background:#fff;padding:1.25rem;border-radius:.5rem;box-shadow:0 6px 18px rgba(15,23,42,.06)}
+.contact form{max-width:420px;margin:1rem auto;display:flex;flex-direction:column;gap:.75rem}
+.contact input{padding:.75rem;border:1px solid #e5e7eb;border-radius:.375rem}
+.contact button{padding:.75rem;background:#111827;color:#fff;border-radius:.375rem;border:none}
+footer{padding:2rem 0;text-align:center;color:#6b7280}
+@media(min-width:768px){.hero h1{font-size:3rem}}
